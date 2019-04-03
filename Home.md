@@ -31,6 +31,10 @@ Welcome to the rdf-scheme-editor wiki!
 
 3 Сделать юнит-тест функции executeGet, воспользовавшись кодом из Repositories.stories.js
 
+* Обратите внимание, что код в Repositories.stories.js асинхронный и для него надо использовать советы из:
+
+[Jest: Testing Asynchronous Code](https://jestjs.io/docs/en/asynchronous)
+
 Более подробное руководство по Jest вообще и матчерам в частности:
 
 * [Jest: Getting started](https://jestjs.io/docs/en/getting-started.html)
