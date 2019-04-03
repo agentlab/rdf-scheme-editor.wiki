@@ -3,12 +3,19 @@ Welcome to the rdf-scheme-editor wiki!
 # Лабораторная работа №2
 
 0 Установить Nodejs (в систему, или использовать docker контейнер)
+
 1 Склонировать (или спулить) репозиторий https://github.com/agentlab/rdf-scheme-editor.git
+
 2 Скачать зависимости с помощью npm install
+
 3 Запустить сторибук с помощью npm run storybook
+
 4 Изучить стори Hello.stories.js
+
 5 Написать свою стори с меню (блок меню слева) [RDF4J](https://agentlab.ru/rdf4j-workbench/) с использованием [Ant Design Menu](https://ant.design/components/menu/)
+
 6 Показать стори преподавателю и обсудить
+
 7 Получить задание на защиту (самостоятельно сделать компонент React.JS в сторибук)
 
 # Лабораторная работа №3
